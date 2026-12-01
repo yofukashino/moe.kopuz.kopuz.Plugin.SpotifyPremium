@@ -1,0 +1,132 @@
+[
+    {
+        "type": "archive",
+        "url": "https://static.rust-lang.org/dist/2026-11-27/rustc-1.100.1-aarch64-unknown-linux-gnu.tar.xz",
+        "sha256": "1c195c642704e29d908f784e4df6b3fd90bc792f8ac8a1b222b1dfa36c8f9e40",
+        "dest": "rustc",
+        "only-arches": [
+            "aarch64"
+        ],
+        "x-checker-data": {
+            "type": "rust",
+            "package": "rustc",
+            "channel": "stable",
+            "target": "aarch64-unknown-linux-gnu"
+        }
+    },
+    {
+        "type": "archive",
+        "url": "https://static.rust-lang.org/dist/2026-11-27/rustc-1.100.1-x86_64-unknown-linux-gnu.tar.xz",
+        "sha256": "e8e8f0a79da23a7526aea34f2da59e96ea8f51e4ef5e5a3831f71f41e63a495e",
+        "dest": "rustc",
+        "only-arches": [
+            "x86_64"
+        ],
+        "x-checker-data": {
+            "type": "rust",
+            "package": "rustc",
+            "channel": "stable",
+            "target": "x86_64-unknown-linux-gnu"
+        }
+    },
+    {
+        "type": "shell",
+        "commands": [
+            " ./install.sh --prefix=${FLATPAK_DEST}/lib/sdk/rust --without=rust-docs --without=rust-docs-json-preview --disable-ldconfig --verbose"
+        ],
+        "dest": "rustc"
+    },
+    {
+        "type": "archive",
+        "url": "https://static.rust-lang.org/dist/2026-11-27/cargo-1.100.1-aarch64-unknown-linux-gnu.tar.xz",
+        "sha256": "c1996df187de68a3b637a211424ad17988c78eed483199067333081f38989ee9",
+        "dest": "cargo",
+        "only-arches": [
+            "aarch64"
+        ],
+        "x-checker-data": {
+            "type": "rust",
+            "package": "cargo",
+            "channel": "stable",
+            "target": "aarch64-unknown-linux-gnu"
+        }
+    },
+    {
+        "type": "archive",
+        "url": "https://static.rust-lang.org/dist/2026-11-27/cargo-1.100.1-x86_64-unknown-linux-gnu.tar.xz",
+        "sha256": "f0a81f7ea2e3238e85fadb3b9f5bc03111ed368697a04dd350567f6ed836d638",
+        "dest": "cargo",
+        "only-arches": [
+            "x86_64"
+        ],
+        "x-checker-data": {
+            "type": "rust",
+            "package": "cargo",
+            "channel": "stable",
+            "target": "x86_64-unknown-linux-gnu"
+        }
+    },
+    {
+        "type": "shell",
+        "commands": [
+            " ./install.sh --prefix=${FLATPAK_DEST}/lib/sdk/rust --without=rust-docs --without=rust-docs-json-preview --disable-ldconfig --verbose"
+        ],
+        "dest": "cargo"
+    },
+    {
+        "type": "archive",
+        "url": "https://static.rust-lang.org/dist/2026-11-27/rust-std-1.100.1-aarch64-unknown-linux-gnu.tar.xz",
+        "sha256": "0d3133492cb063e54073458f05dc59d7ec05a944f6942f47854b6aef74b6ec26",
+        "dest": "rust-std",
+        "only-arches": [
+            "aarch64"
+        ],
+        "x-checker-data": {
+            "type": "rust",
+            "package": "rust-std",
+            "channel": "stable",
+            "target": "aarch64-unknown-linux-gnu"
+        }
+    },
+    {
+        "type": "archive",
+        "url": "https://static.rust-lang.org/dist/2026-11-27/rust-std-1.100.1-x86_64-unknown-linux-gnu.tar.xz",
+        "sha256": "27c6ff8ce7d6a968dc98c74e0c214a92a1e7b61d7c2b027189040bc649a4bdc1",
+        "dest": "rust-std",
+        "only-arches": [
+            "x86_64"
+        ],
+        "x-checker-data": {
+            "type": "rust",
+            "package": "rust-std",
+            "channel": "stable",
+            "target": "x86_64-unknown-linux-gnu"
+        }
+    },
+    {
+        "type": "shell",
+        "commands": [
+            " ./install.sh --prefix=${FLATPAK_DEST}/lib/sdk/rust --without=rust-docs --without=rust-docs-json-preview --disable-ldconfig --verbose"
+        ],
+        "dest": "rust-std"
+    },
+    {
+        "type": "archive",
+        "url": "https://static.rust-lang.org/dist/2026-11-27/rust-std-1.100.1-wasm32-wasip2.tar.xz",
+        "sha256": "02c3a3669db66716b1b0eb2b2c713f3e120cd606b3132b156dc5e3159030b1b8",
+        "dest": "rust-std-wasm32-wasip2",
+        "x-checker-data": {
+            "type": "rust",
+            "package": "rust-std",
+            "channel": "stable",
+            "target": "wasm32-wasip2"
+        }
+    },
+    {
+        "type": "shell",
+        "commands": [
+            "./install.sh --prefix=${FLATPAK_DEST}/lib/sdk/rust --without=rust-docs --without=rust-docs-json-preview --disable-ldconfig --verbose"
+        ],
+        "dest": "rust-std-wasm32-wasip2"
+    }
+]

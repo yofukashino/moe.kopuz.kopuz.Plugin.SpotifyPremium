@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="addon">
+  <id>moe.kopuz.kopuz.Plugin.SpotifyPremium</id>
+  <extends>moe.kopuz.kopuz</extends>
+  <name>SpotifyPremium</name>
+
+  <summary>A Kopuz plugin: Spotify, streamed over the client's own protocol</summary>
+
+  <url type="homepage">https://github.com/FormalSnake/kopuz-plugin-spotify</url>
+  <url type="bugtracker">https://github.com/FormalSnake/kopuz-plugin-spotify/issues</url>
+  
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+
+  <releases>
+      <release version="0.1.1" date="2026-11-29">
+      <url type="details">https://github.com/FormalSnake/kopuz-plugin-spotify/releases/tag/v0.1.1</url>
+    </release>
+  </releases>
+
+  <developer id="dev.formalsnake">
+    <name>FormalSnake</name>
+  </developer>
+</component>

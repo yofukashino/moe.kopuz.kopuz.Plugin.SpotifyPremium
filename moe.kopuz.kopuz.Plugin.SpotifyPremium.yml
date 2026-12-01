@@ -1,0 +1,43 @@
+id: moe.kopuz.kopuz.Plugin.SpotifyPremium
+runtime: moe.kopuz.kopuz
+runtime-version: stable
+branch: stable
+sdk: org.freedesktop.Sdk//26.08
+build-extension: true
+appstream-compose: false
+separate-locales: false
+build-options:
+  strip: true
+  prefix: /app/plugins/SpotifyPremium
+modules:
+  - name: SpotifyPremium
+    buildsystem: simple
+    cleanup: 
+        - "/lib"
+    build-options:
+      strip: true
+      prepend-path: "/app/plugins/SpotifyPremium/lib/sdk/rust/bin"
+      env:
+          RUST_BACKTRACE: "1"
+          CARGO_NET_OFFLINE: "true"
+          CARGO_HOME: "/run/build/SpotifyPremium/cargo"
+    build-commands:
+      - cp -r flatpak-cargo/git/kopuz-*/daemon/* cargo
+      - cargo build --release --target wasm32-wasip2
+      - install -Dm644 kopuz-plugin.toml ${FLATPAK_DEST}/kopuz-plugin.toml
+      - install -Dm644 target/wasm32-wasip2/release/kopuz_plugin_spotify.wasm  ${FLATPAK_DEST}/plugin.wasm
+    post-install:
+      - install -Dpm0644 -t ${FLATPAK_DEST}/share/metainfo ${FLATPAK_ID}.metainfo.xml
+    sources:            
+        - type: git
+          url: https://github.com/FormalSnake/kopuz-plugin-spotify.git
+          tag: v0.1.1
+          commit: d649aa624624994403cfbc8dae5b1b8c0ebafde9
+          x-checker-data: 
+              type: "git"
+              is-main-source: true
+              tag-pattern: ^v(\\d+\\.\\d+\\.\\d+)$        
+        - type: file
+          path: moe.kopuz.kopuz.Plugin.SpotifyPremium.metainfo.xml
+        - cargo-sources.json  
+        - rust.json
