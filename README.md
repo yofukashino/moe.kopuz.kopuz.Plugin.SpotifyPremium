@@ -1,5 +1,5 @@
 
-###Example flatpak plugin manifest for kopuz.
+### Example flatpak plugin manifest for kopuz.
 
 This is example for flatpak manifest using [kopuz-plugin-spotify](https://github.com/FormalSnake/kopuz-plugin-spotify.git)
 
